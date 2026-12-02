@@ -1,0 +1,1534 @@
+{
+  "date": "2026-12-02",
+  "category": "research",
+  "article_count": 361,
+  "source_count": 14,
+  "matched_count": 350,
+  "top_entities": [
+    {
+      "name": "ResearchGeneral",
+      "count": 3327
+    },
+    {
+      "name": "Research Areas",
+      "count": 225
+    },
+    {
+      "name": "Techniques",
+      "count": 177
+    },
+    {
+      "name": "Tasks",
+      "count": 173
+    },
+    {
+      "name": "Institutions",
+      "count": 37
+    },
+    {
+      "name": "Venues",
+      "count": 27
+    }
+  ],
+  "sources": {
+    "arXiv CS.AI": 30,
+    "arXiv CS.CL": 30,
+    "arXiv CS.LG": 30,
+    "arXiv CS.CV": 30,
+    "arXiv CS.NE": 26,
+    "arXiv Stat.ML": 30,
+    "Google AI Blog": 20,
+    "OpenAI Blog": 30,
+    "DeepMind Blog": 30,
+    "Microsoft Research": 10,
+    "Hugging Face Blog": 30,
+    "OpenAlex AI Citation Feed": 30,
+    "Towards Data Science": 20,
+    "The Gradient": 15
+  },
+  "generated_at": "2026-12-02T00:36:04.544421+00:00",
+  "articles": [
+    {
+      "event_model_payload": {
+        "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
+        "source_url": "https://arxiv.org/abs/2611.38066",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
+        "source_url": "https://arxiv.org/abs/2611.38092",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+        "source_url": "https://arxiv.org/abs/2611.38105",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+        "source_url": "https://arxiv.org/abs/2611.38107",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
+        "source_url": "https://arxiv.org/abs/2611.38108",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
+        "source_url": "https://arxiv.org/abs/2611.38183",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
+        "source_url": "https://arxiv.org/abs/2611.38190",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
+        "source_url": "https://arxiv.org/abs/2611.38195",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
+        "source_url": "https://arxiv.org/abs/2611.38214",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "TesseraKV: KV Paging via Co-retrieval",
+        "source_url": "https://arxiv.org/abs/2611.38220",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Does Representation Matching Make Refusal Harder to Ablate? A Controlled Study of Iterated Linear Attacks",
+        "source_url": "https://arxiv.org/abs/2611.38228",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Similar patients make language models predict death less often, not better",
+        "source_url": "https://arxiv.org/abs/2611.38231",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "LookAheadOPD: Progress-Guided On-Policy Distillation for Agentic Tasks",
+        "source_url": "https://arxiv.org/abs/2611.38242",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "From Scientific Controversies to Structured Understandings: Reflective Analysis in Artificial Intelligence, Cognitive Science, and Computing",
+        "source_url": "https://arxiv.org/abs/2611.38269",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Language Models Can Manufacture and Scale Looped Transformers via Weight Rewriting",
+        "source_url": "https://arxiv.org/abs/2611.38273",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "LLM Judges Can Encode More About Summary Quality Than Their Scores Report",
+        "source_url": "https://arxiv.org/abs/2611.38282",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "RSI-Atlas: From Paper Chains to Verified Research Steps",
+        "source_url": "https://arxiv.org/abs/2611.38294",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+        "source_url": "https://arxiv.org/abs/2611.38305",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Searching Beyond the Data: Value-Function Exploitation and the Cost of Staying on Support in MOBA Drafting",
+        "source_url": "https://arxiv.org/abs/2611.38323",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Drafting for the Players: Player-Aware Values and Proposals for MOBA Draft Search",
+        "source_url": "https://arxiv.org/abs/2611.38325",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Generative AI and Advanced Analytics for Financial Modeling, Valuation and Strategic Decision-Making",
+        "source_url": "https://arxiv.org/abs/2611.38337",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Model Internals Speak Volumes: J-Lens Loudness Predicts Decodability",
+        "source_url": "https://arxiv.org/abs/2611.38349",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "VeriLoop: Deterministic Evidence Gates and Path-Isolated Cross-Model Auditing for Autonomous Research",
+        "source_url": "https://arxiv.org/abs/2611.38363",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Margin-Gated Cascade Reranking: Does Per-Query Depth Selection Beat a Fixed Top-k?",
+        "source_url": "https://arxiv.org/abs/2611.38368",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Interpretable EEG Microstates: Improving Modified K-Means Temporal Dynamics with a Recurrent, Person-Specific Variational Deep Embedding",
+        "source_url": "https://arxiv.org/abs/2611.38379",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "What Compact MoE Models Reveal About Coding Harnesses",
+        "source_url": "https://arxiv.org/abs/2611.38385",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Verification Beats Voting, If the Verifier Is Stronger: Gold-Free Answer Selection Without Re-Solving",
+        "source_url": "https://arxiv.org/abs/2611.38395",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit",
+        "source_url": "https://arxiv.org/abs/2611.38418",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Wait...what was I doing? A Case Analysis of How Compaction Methods Shape a Coding Agent's Continuity in Task and Metacognitive Stance",
+        "source_url": "https://arxiv.org/abs/2611.38421",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "FireGround: Benchmarking Embodied Decision-Making in Dynamic Residential Fires",
+        "source_url": "https://arxiv.org/abs/2611.38438",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Time in the Residual Stream: How Language Models Encode Temporal Horizon",
+        "source_url": "https://arxiv.org/abs/2611.37970",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Do Language Models Rethink After Retraction? Characterizing Belief Revision Under Support Withdrawal",
+        "source_url": "https://arxiv.org/abs/2611.37980",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Undercurrent: Production-Grade Activation Probing for Live LLM Inference",
+        "source_url": "https://arxiv.org/abs/2611.37983",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Interactions with large language models increase support for refugees",
+        "source_url": "https://arxiv.org/abs/2611.37984",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Towards Test-Time Adaptation for Emergent Language under Complexity Shifts",
+        "source_url": "https://arxiv.org/abs/2611.37985",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Shared Misses, Individual Extras: Multi-Model Agreement and Document Length in LLM-Based Policy Evidence Analysis",
+        "source_url": "https://arxiv.org/abs/2611.38035",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+        "source_url": "https://arxiv.org/abs/2611.38050",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+        "source_url": "https://arxiv.org/abs/2611.38132",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SwaFlow: A Fully Open Suite for Studying Riemannian Flow Language Models Across Training and Scale",
+        "source_url": "https://arxiv.org/abs/2611.38244",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "MOLDCAST: Contradiction Retrieval with a Single Inner Product",
+        "source_url": "https://arxiv.org/abs/2611.38271",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Sparse Attention with Entropy-Triggered KV Refresh",
+        "source_url": "https://arxiv.org/abs/2611.38285",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "The BamNLP Emotion Hub: Towards Generalizing Models for Multiple Tasks in Emotion Analysis",
+        "source_url": "https://arxiv.org/abs/2611.38303",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Two Views, Two Strengths: Factorized Contrastive Decoding for Context-Faithful Large Language Models",
+        "source_url": "https://arxiv.org/abs/2611.38311",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Do You Feel Dizzy? A Language Model That Senses Its Own Precision",
+        "source_url": "https://arxiv.org/abs/2611.38324",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Before a Human Reads the Name: How Identity Cues on Matched R\\'esum\\'es Shape LLM Hiring Decisions",
+        "source_url": "https://arxiv.org/abs/2611.38336",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "LLM Rationale Distillation for Spacecraft Mechanism Health Monitoring",
+        "source_url": "https://arxiv.org/abs/2611.38396",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Predicting Memorization Before Fine-Tuning Language Models",
+        "source_url": "https://arxiv.org/abs/2611.38437",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "When Visual Critique Helps and Hurts: Structured Feedback for Scientific Plot Generation",
+        "source_url": "https://arxiv.org/abs/2611.38442",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Latent Safety Probes: Harmful-Input Detection Does Not Validate Behavioural Safety",
+        "source_url": "https://arxiv.org/abs/2611.38465",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "FOLBench: A Logic-Grounded Evaluation Suite for Evaluating Open-Ended Responses using Graph-Based Semantic Metrics on First-Order Logic form of Natural Language",
+        "source_url": "https://arxiv.org/abs/2611.38479",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Towards Diagnostic Feedback for Related Work Writing: A Span-Level Benchmark",
+        "source_url": "https://arxiv.org/abs/2611.38499",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "LLM Polishing as Dynamic Range Compression of Social Signals",
+        "source_url": "https://arxiv.org/abs/2611.38526",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Rethinking Task Success for Embodied LLM Agents",
+        "source_url": "https://arxiv.org/abs/2611.38531",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Self-Simulation as Knowledge Restatement in LLM Agents",
+        "source_url": "https://arxiv.org/abs/2611.38541",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SLAI T-Rex-V2: Full-Stack Post-Training, RL Infrastructure, and Agentic Modeling for Operations Research on Ascend SuperPOD",
+        "source_url": "https://arxiv.org/abs/2611.38571",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "LaunderBench: A Controlled Diagnostic of Provenance Use and Handoffs in LLM Research Agents",
+        "source_url": "https://arxiv.org/abs/2611.38579",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+        "source_url": "https://arxiv.org/abs/2611.38590",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Harmfulness Remains Linearly Decodable While Refusal Behavior Degrades under Benign Fine-Tuning",
+        "source_url": "https://arxiv.org/abs/2611.38620",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Auditing Current-Vector Selectivity in Cross-Model Residual Transfer",
+        "source_url": "https://arxiv.org/abs/2611.38621",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "RoTA: Role-Preserving Table Alignment for Frozen LLMs",
+        "source_url": "https://arxiv.org/abs/2611.38663",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
+        "source_url": "https://arxiv.org/abs/2611.37960",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Structural Imagination Spaces: A Formal Theory of Layered Internal Structure",
+        "source_url": "https://arxiv.org/abs/2611.37961",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
+        "source_url": "https://arxiv.org/abs/2611.37962",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "UAVCAN-Graph: Temporal Graph Construction and Residual GNN for Multi-Class Attack Detection in UAV Systems",
+        "source_url": "https://arxiv.org/abs/2611.37963",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Quantum Kernel Based Classification for Quishing Detection: A Comparative Study of QKNN and QSVM",
+        "source_url": "https://arxiv.org/abs/2611.37964",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Using Action-Conditioned Lookahead in a Learned Game Policy: A Tank Trouble Case Study",
+        "source_url": "https://arxiv.org/abs/2611.37965",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+        "source_url": "https://arxiv.org/abs/2611.37967",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Position: Predictive Uncertainty Is Not Enough -- Joint Distribution for Full Uncertainty Representation",
+        "source_url": "https://arxiv.org/abs/2611.37968",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Trustworthy Knowledge Distillation in Federated Learning: A Systematic Review of Proxy Strategies",
+        "source_url": "https://arxiv.org/abs/2611.37969",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Does Image Disagreement Help Decide Which Breast Ultrasound Predictions to Defer?",
+        "source_url": "https://arxiv.org/abs/2611.38027",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Neural networks whose nonlinearity lives in the memory: linear general fractional systems with state-dependent order",
+        "source_url": "https://arxiv.org/abs/2611.38079",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Extrapolative Operator Inference with State Correction: An Error-Triggered Windowed 4D-Var Framework",
+        "source_url": "https://arxiv.org/abs/2611.38085",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "GLED-Bench: A Unified Benchmark for Graph-Level Anomalous Event Detection on Dynamic Graphs",
+        "source_url": "https://arxiv.org/abs/2611.38087",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Do operators need deep learning to forecast shared-bike demand around metro stations? Evidence from Shanghai",
+        "source_url": "https://arxiv.org/abs/2611.38091",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "NeuroPredict: EEG Based Deep Learning Framework for SSRI Response Prediction in Major Depressive Disorder",
+        "source_url": "https://arxiv.org/abs/2611.38096",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Steering Out of the Loop: Does Weight-Space Programming Add Reasoning Ability?",
+        "source_url": "https://arxiv.org/abs/2611.38097",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "WEAVE: Weather-field Exchange for Atmospheric Variable Estimation",
+        "source_url": "https://arxiv.org/abs/2611.38110",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+        "source_url": "https://arxiv.org/abs/2611.38168",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Cross-Modal Prediction of fNIRS Haemodynamics From Infra-Slow EEG: Ridge Regression, Shared Low-Rank Space and Two-Run Calibration",
+        "source_url": "https://arxiv.org/abs/2611.38196",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Post-Hoc Tail Calibration of Probabilistic Predictions Above an Operational Threshold",
+        "source_url": "https://arxiv.org/abs/2611.38213",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Learning Tunable and Auditable Specifications for Private Tabular Data",
+        "source_url": "https://arxiv.org/abs/2611.38252",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Mult-Domain Discrete Graph Generation",
+        "source_url": "https://arxiv.org/abs/2611.38253",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Escaping the One-Step Trap: Temporal Shortcuts and Stopped-Option Semigroups for Jumpy World Models",
+        "source_url": "https://arxiv.org/abs/2611.38266",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
+        "source_url": "https://arxiv.org/abs/2611.38268",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Extrapolation across Phase Transitions with Polynomial and Kernel Regression: Error Bounds and Power-Law Scaling",
+        "source_url": "https://arxiv.org/abs/2611.38278",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Selective Capability Removal in Open-Weight Models",
+        "source_url": "https://arxiv.org/abs/2611.38283",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Flexible Near Optimal Policies under Model Uncertainty",
+        "source_url": "https://arxiv.org/abs/2611.38300",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Prefix-Conditioned Boltzmann Generators",
+        "source_url": "https://arxiv.org/abs/2611.38317",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "A Useful Weight Repair Can Carry a Second Behaviour in the Same Coordinates",
+        "source_url": "https://arxiv.org/abs/2611.38350",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Adaptive Sequence Modeling for Progressive Emergency Medical Service Protocol Prediction Under Streaming Information",
+        "source_url": "https://arxiv.org/abs/2611.38357",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "ODF-Net: Orientation Diffusion for Corruption-Robust Recognition on Degraded Media",
+        "source_url": "https://arxiv.org/abs/2611.37998",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Option Order and Labels in Jev-Style Visual Decisions: What Training-Free Debiasing Transfers from Text to Vision",
+        "source_url": "https://arxiv.org/abs/2611.37999",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Detecting Missing Expected Events in Temporal Grounding with Opposite-Action Videos",
+        "source_url": "https://arxiv.org/abs/2611.38002",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Taomate-F1: Trajectory-Aware Streaming Audio-Visual Generation from First and Last Frames",
+        "source_url": "https://arxiv.org/abs/2611.38003",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "EOV-Bench: An Evidence-Oriented Benchmark for Long-Horizon Streaming Video Understanding",
+        "source_url": "https://arxiv.org/abs/2611.38004",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "ADAPT: Adapting Vision Foundation Models to Dermatology on a Single GPU",
+        "source_url": "https://arxiv.org/abs/2611.38005",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+        "source_url": "https://arxiv.org/abs/2611.38006",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Reorienting Adversarial Optimization for Transferable Vision-Language Attacks",
+        "source_url": "https://arxiv.org/abs/2611.38007",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "ReView: Online Zero-Shot 3D Instance Segmentation by Revisiting Past Views",
+        "source_url": "https://arxiv.org/abs/2611.38008",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Hidden Hazards: Placement-Controlled Camera Degradation and Training-Free Temporal Repair for Driving VLA Models",
+        "source_url": "https://arxiv.org/abs/2611.38009",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "FairTalking-Bench: A Large-Scale Demographic-Balanced Talking-Head Video Benchmark for Deepfake Detection",
+        "source_url": "https://arxiv.org/abs/2611.38010",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Reading What Images Imply: Visual Opinion Mining in Vision-Language Models",
+        "source_url": "https://arxiv.org/abs/2611.38012",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Depth Completion as In-Context Tabular Regression",
+        "source_url": "https://arxiv.org/abs/2611.38013",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Naming places makes AI models fabricate disaster damage",
+        "source_url": "https://arxiv.org/abs/2611.38014",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Look Before You LEAP: Mitigating the Imitation Gap in Privileged Vision On-Policy Distillation with Verifiable Rewards",
+        "source_url": "https://arxiv.org/abs/2611.38015",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SERA: Towards Reliable Medical Image Segmentation through Agentic Error Review",
+        "source_url": "https://arxiv.org/abs/2611.38016",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "OCRia-nano-1: Fast, Accurate CPU Parsing with 8.1M Parameters",
+        "source_url": "https://arxiv.org/abs/2611.38018",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Shortcut or Overlap? Separating Demographic Reliance from Genuine Biology in Medical Vision Foundation Models",
+        "source_url": "https://arxiv.org/abs/2611.38022",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "When Do Composition Errors Change Decisions? Order Effects in Frozen Representations and World Models",
+        "source_url": "https://arxiv.org/abs/2611.38023",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Confidence-Gated Extraction of Handwritten Bengali Land Records with a Fine-Tuned Vision-Language Model",
+        "source_url": "https://arxiv.org/abs/2611.38024",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "PlayRender: Streaming Neural Rendering for Interactive Worlds",
+        "source_url": "https://arxiv.org/abs/2611.38025",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+        "source_url": "https://arxiv.org/abs/2611.38028",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Joint CTC/Attention Decoding and Repertoire Priors for Staff-Level Recognition of Medieval Plainchant",
+        "source_url": "https://arxiv.org/abs/2611.38029",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Classification of Unseen Identity Documents for Document Forensics",
+        "source_url": "https://arxiv.org/abs/2611.38032",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Watch, Don't Glance: A Procedurally Generated Video Benchmark for Temporal Geometric and Physical Reasoning",
+        "source_url": "https://arxiv.org/abs/2611.38033",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Compact SSM Hidden States for Accurate and Efficient Event-Based Vision",
+        "source_url": "https://arxiv.org/abs/2611.38034",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "PenGPT: A Generative Transformer for Handwriting and Sketches",
+        "source_url": "https://arxiv.org/abs/2611.38036",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Multimodal Deep Learning for Flood Detection: Integrating Water Level Sensors, Rainfall, Cameras, and Satellite Imagery",
+        "source_url": "https://arxiv.org/abs/2611.38037",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Conditioning Source and Velocity: Feature Inversion for Humans and Machines",
+        "source_url": "https://arxiv.org/abs/2611.38038",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "DiT2MoE: Learnable Non-Exclusive MoEfication for Diffusion Transformers",
+        "source_url": "https://arxiv.org/abs/2611.38039",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SPARC: Task-Free Class-Incremental Learning for Deep Spiking Neural Networks under a Local Rule",
+        "source_url": "https://arxiv.org/abs/2611.38823",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SpikeToken: Learning Subword Vocabularies and Tokenizing Bytes with Spiking Networks",
+        "source_url": "https://arxiv.org/abs/2611.39140",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SpikeBill: An Open Cost Simulator for Large Spiking Neural Networks on Multi-Chip Neuromorphic Systems",
+        "source_url": "https://arxiv.org/abs/2611.39354",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Automatic Generation of Multi-Objective Optimization Benchmark Problems via Evolutionary Algorithms and Large Language Models",
+        "source_url": "https://arxiv.org/abs/2611.40474",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Multi-Objective Multi-Agent Path Finding Based on Two-Stage Evolutionary Algorithms",
+        "source_url": "https://arxiv.org/abs/2611.40491",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "What must be built in? Small spiking networks learning $4\\times4$ Sudoku across levels of skill encapsulation",
+        "source_url": "https://arxiv.org/abs/2611.41343",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Explanation-Guided Evolution of LLM-driven Feature Engineering",
+        "source_url": "https://arxiv.org/abs/2611.41572",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Cost-aware Stopping and Benchmarking for Evolutionary Optimization",
+        "source_url": "https://arxiv.org/abs/2611.41849",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Neural networks whose nonlinearity lives in the memory: linear general fractional systems with state-dependent order",
+        "source_url": "https://arxiv.org/abs/2611.38079",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Exact Solutions and Topological Phase Transitions to Boolean Logic in Minimal RNNs",
+        "source_url": "https://arxiv.org/abs/2611.38168",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Novelty geometry, plasticity locus, and interference in hierarchical neural networks",
+        "source_url": "https://arxiv.org/abs/2611.38623",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Temporal Predictive Coding for Training-Free ANN-to-SNN Conversion",
+        "source_url": "https://arxiv.org/abs/2611.39006",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Stochastic Dynamics of Long-Horizon Generative Model",
+        "source_url": "https://arxiv.org/abs/2611.40950",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Local credit assignment through short-term synaptic states in spiking networks",
+        "source_url": "https://arxiv.org/abs/2611.41080",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "SNN-STEM: Towards High-Performance Aerial Object Detection with Frequency-Enhanced Spiking Neural Networks",
+        "source_url": "https://arxiv.org/abs/2611.41219",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "BrainFLORA: Uncovering Brain Concept Representation via Multimodal Neural Embeddings",
+        "source_url": "https://arxiv.org/abs/2507.09747",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Pareto-Optimal Anytime Algorithms via Bayesian Racing",
+        "source_url": "https://arxiv.org/abs/2603.08493",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Benchmarking Tabular Foundation Models as Surrogates in Expensive Evolutionary Optimization",
+        "source_url": "https://arxiv.org/abs/2609.18130",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Universal Procedural Boundary Decision Map: Constant-Storage Real-Time Edge Triage Across Heterogeneous Domains",
+        "source_url": "https://arxiv.org/abs/2609.25498",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Orbital Error Dynamics: Self-Organized Boundary Surfing, Heavy-Tailed Stochastic Escape, and Adaptive Gradient Gating in Zero-Storage Procedural Neural Synthesis",
+        "source_url": "https://arxiv.org/abs/2609.30115",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "ERD-MACO: Exact Reload Decoding in Matrix-Based Ant Colony Optimization for Hierarchical Replenishment Routing",
+        "source_url": "https://arxiv.org/abs/2611.15338",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "CA-EC: Contour-Assisted Evolutionary Computation With Peak Structure Learning",
+        "source_url": "https://arxiv.org/abs/2611.15641",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Green ACO: An Energy-Aware Ant Colony Optimization Framework for MAX-SAT",
+        "source_url": "https://arxiv.org/abs/2611.28109",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "An Amortized Efficiency Threshold for Comparing Neural and Heuristic Solvers in Combinatorial Optimization",
+        "source_url": "https://arxiv.org/abs/2605.14624",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Short-Term Synaptic Plasticity Stabilizes Goal-Conditioned Dynamics in a Prefrontal Cortex-Inspired Reservoir Model for Multistep Goal-Directed Action Planning",
+        "source_url": "https://arxiv.org/abs/2606.03481",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Operator Calculus for Population-Based Optimization: Modular Convergence and Finite-Population Guarantees",
+        "source_url": "https://arxiv.org/abs/2606.14289",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Online Conformal Prediction Methods for Sequential Loss Minimization",
+        "source_url": "https://arxiv.org/abs/2611.38217",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Private Confidence Regions for M-Estimation via Exponential Mechanism Asymptotics",
+        "source_url": "https://arxiv.org/abs/2611.38389",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Model Order Selection for Overparameterized Hidden Markov Models",
+        "source_url": "https://arxiv.org/abs/2611.38469",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Estimation History and Retransformation in Machine-Learning Range-Variance Forecasting",
+        "source_url": "https://arxiv.org/abs/2611.38494",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Minimax Optimal Adversarial Reinforcement Learning",
+        "source_url": "https://arxiv.org/abs/2611.38536",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Fully Node-Private Gradient Descent",
+        "source_url": "https://arxiv.org/abs/2611.38585",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "When Does Geometry Emerge from Memorization in Transformers?",
+        "source_url": "https://arxiv.org/abs/2611.38644",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Trajectory Replay in Sequential Flow Matching: Concentration & Coverage",
+        "source_url": "https://arxiv.org/abs/2611.38694",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Differential Privacy Over Lie Groups",
+        "source_url": "https://arxiv.org/abs/2611.38992",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "A Theoretical Perspective on DDPM: The Denoising Process as an Exact Reverse-Time Diffusion",
+        "source_url": "https://arxiv.org/abs/2611.39256",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Algorithmic Stability I: Concentration in Hilbert Space",
+        "source_url": "https://arxiv.org/abs/2611.39677",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Black-Box Test-Time Personalization: Optimality and Collaboration",
+        "source_url": "https://arxiv.org/abs/2611.40278",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Momentum Smooths the Path to Gradient Equilibrium",
+        "source_url": "https://arxiv.org/abs/2611.40286",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Exact theory of next-token prediction",
+        "source_url": "https://arxiv.org/abs/2611.40496",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Escort Entropic Optimal Transport for Controllable Tail Decay",
+        "source_url": "https://arxiv.org/abs/2611.40803",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Non-nested least-squares model averaging: oracle improvement and adaptive candidate model construction",
+        "source_url": "https://arxiv.org/abs/2611.40981",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Riemannian Sample-Average Approximation under Markov Dependence: Finite-Sample Guarantees, One-Step Refinement, and Inference",
+        "source_url": "https://arxiv.org/abs/2611.41390",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Nonlinear Representation Learning in Deep Generative Models for Out-of-distribution Generation",
+        "source_url": "https://arxiv.org/abs/2611.41411",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Debiasing Sketched Ridge Regression: A Functional Estimation Perspective",
+        "source_url": "https://arxiv.org/abs/2611.41765",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Security Fix Dynamics: the Case of the Linux Kernel",
+        "source_url": "https://arxiv.org/abs/2611.41856",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Select-then-Knock: Multi-Split Feature Selection for Compact Biomarker Nomination",
+        "source_url": "https://arxiv.org/abs/2611.37993",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
+        "source_url": "https://arxiv.org/abs/2611.38105",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+        "source_url": "https://arxiv.org/abs/2611.38159",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Extrapolation across Phase Transitions with Polynomial and Kernel Regression: Error Bounds and Power-Law Scaling",
+        "source_url": "https://arxiv.org/abs/2611.38278",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Data-derived extrapolation priors for post-hoc Pareto reranking in symbolic regression",
+        "source_url": "https://arxiv.org/abs/2611.38355",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "B$^2$OMD: Near-Optimal Regret Guarantee for Adversarial MDPs with Unknown Transitions and Bandit Feedback",
+        "source_url": "https://arxiv.org/abs/2611.38473",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Long-Time Error Bounds for the Sinkhorn Wasserstein Gradient Flow",
+        "source_url": "https://arxiv.org/abs/2611.38478",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Representation-Augmented Diffusions",
+        "source_url": "https://arxiv.org/abs/2611.38485",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Residual Penalties Versus Algebraic Completion In Conditional Diffusion",
+        "source_url": "https://arxiv.org/abs/2611.38528",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Fitting Bayesian stable isotope mixing models in under a second with prior-data fitted networks",
+        "source_url": "https://arxiv.org/abs/2611.38583",
+        "published": "2026-12-01T05:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "source_url": "https://openai.com/index/openai-aws-reinvent-2026",
+        "published": "2026-12-01T16:30:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "source_url": "https://openai.com/business/customer-stories/netomi-2026",
+        "published": "2026-11-30T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "People must remain in control of the future",
+        "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "published": "2026-11-30T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "source_url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "published": "2026-11-30T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+        "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+        "published": "2026-11-24T13:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Searching for distant planets with Astra",
+        "source_url": "https://openai.com/index/searching-for-distant-planets-with-astra",
+        "published": "2026-11-24T11:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "How Intentful uses dots to make more time for growth",
+        "source_url": "https://openai.com/business/customer-stories/intentful-dots",
+        "published": "2026-11-24T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Clay helps sales teams win with Codex and ChatGPT",
+        "source_url": "https://openai.com/business/customer-stories/clay-plugins-openai",
+        "published": "2026-11-24T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "How iFood scales coding agents across 15,000 repositories",
+        "source_url": "https://openai.com/business/customer-stories/ifood",
+        "published": "2026-11-24T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "OpenAI and Cisco introduce Shirudo",
+        "source_url": "https://openai.com/index/introducing-shirudo",
+        "published": "2026-11-23T21:20:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Connected intelligence for in-house legal",
+        "source_url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal",
+        "published": "2026-11-23T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Richpanel helps companies automate 50% of support in 30 days",
+        "source_url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
+        "published": "2026-11-23T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Perplexity and Intelligence",
+        "source_url": "https://openai.com/index/perplexity-and-intelligence",
+        "published": "2026-11-22T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Combatting adversarial distillation",
+        "source_url": "https://openai.com/index/combatting-adversarial-distillation",
+        "published": "2026-11-20T10:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+        "source_url": "https://openai.com/business/customer-stories/hebbia",
+        "published": "2026-11-20T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Can AI help scientists identify promising drug candidates?",
+        "source_url": "https://openai.com/index/introducing-medchembench",
+        "published": "2026-11-20T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
+        "source_url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+        "published": "2026-11-19T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Deploying Daybreak Red",
+        "source_url": "https://openai.com/business/learn/deploying-daybreak-red",
+        "published": "2026-11-19T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "See PR scans in action",
+        "source_url": "https://openai.com/business/learn/pr-scans-demo",
+        "published": "2026-11-19T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Explore the Codex Security Plugin",
+        "source_url": "https://openai.com/business/learn/codex-security-plugin-demo",
+        "published": "2026-11-19T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Get started with Daybreak Blue",
+        "source_url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo",
+        "published": "2026-11-19T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "The Silent Consensus",
+        "source_url": "https://openai.com/index/the-silent-consensus",
+        "published": "2026-11-18T10:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Research acceleration: The jagged frontier",
+        "source_url": "https://openai.com/index/research-acceleration-jagged-frontier",
+        "published": "2026-11-18T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
+        "source_url": "https://openai.com/business/customer-stories/sumitomo-life",
+        "published": "2026-11-18T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Inside the Codex sandbox",
+        "source_url": "https://openai.com/index/inside-the-codex-sandbox",
+        "published": "2026-11-18T08:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Managing frontier AI risk: From training to deployment",
+        "source_url": "https://openai.com/index/managing-frontier-ai-risk",
+        "published": "2026-11-18T06:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
+        "source_url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
+        "published": "2026-11-18T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Advancing chip design with OpenAI models",
+        "source_url": "https://openai.com/index/advancing-chip-design-with-our-models",
+        "published": "2026-11-18T00:00:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Introducing GPT-6.2 Astra and Sol",
+        "source_url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+        "published": "2026-11-17T17:45:00+00:00"
+      }
+    },
+    {
+      "event_model_payload": {
+        "title": "Strengthening NATO and allied cyber defenses with AI",
+        "source_url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+        "published": "2026-11-17T00:00:00+00:00"
+      }
+    }
+  ],
+  "ontology": {
+    "repo": "PaperRadar",
+    "category": "research",
+    "ontology_version": "0.1.0",
+    "event_model_ids": [
+      "paper.benchmark_result",
+      "paper.citation_snapshot",
+      "paper.code_repository",
+      "paper.editorial_coverage",
+      "paper.paper_release"
+    ],
+    "event_model_mappings": {
+      "paper_release": "paper.paper_release",
+      "editorial_coverage": "paper.editorial_coverage",
+      "code_repository": "paper.code_repository",
+      "citation_snapshot": "paper.citation_snapshot",
+      "benchmark_result": "paper.benchmark_result"
+    },
+    "entity_type_hints": [
+      "research.area",
+      "research.venue",
+      "research.technique"
+    ],
+    "source_role_ids": [
+      "primary_evidence"
+    ],
+    "source_role_mappings": {
+      "arXiv CS.AI": "primary_evidence",
+      "arXiv CS.CL": "primary_evidence",
+      "arXiv CS.LG": "primary_evidence",
+      "arXiv CS.CV": "primary_evidence",
+      "arXiv CS.NE": "primary_evidence",
+      "arXiv Stat.ML": "primary_evidence"
+    },
+    "evidence_policy_ids": [
+      "traceable_url_required",
+      "cross_reference_required",
+      "non_authoritative_context_only"
+    ]
+  }
+}
